@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026112808,
-  "updated_at": "2026-11-28T08:15:04Z",
+  "revision": 2026112820,
+  "updated_at": "2026-11-28T20:05:07Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -7857,17 +7857,17 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://streaming-hls1.televizia.org/hls/batumi.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://streaming-hls1.televizia.org/hls/thumbnails/batumi.jpg",
+          "interval_ms": 30000,
+          "cache_buster_param": "time",
           "headers": {
             "Referer": "https://www.kamerebi.live/batumi/"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://streaming-hls1.televizia.org/hls/thumbnails/batumi.jpg",
-          "interval_ms": 30000,
-          "cache_buster_param": "time",
+          "type": "HLS",
+          "url": "https://streaming-hls1.televizia.org/hls/batumi.m3u8",
           "headers": {
             "Referer": "https://www.kamerebi.live/batumi/"
           }
