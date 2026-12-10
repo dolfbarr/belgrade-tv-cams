@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026120911,
-  "updated_at": "2026-12-09T11:25:17Z",
+  "revision": 2026121003,
+  "updated_at": "2026-12-10T03:25:56Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -996,17 +996,17 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_7.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/pancevac.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/pancevac.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_7.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -2906,18 +2906,18 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam17/index.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam17/index.jpg",
+          "interval_ms": 3000,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam17/index.jpg",
-          "interval_ms": 3000,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam17/index.m3u8",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
@@ -2950,18 +2950,18 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam18/index.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam18/index.jpg",
+          "interval_ms": 3000,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam18/index.jpg",
-          "interval_ms": 3000,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam18/index.m3u8",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
