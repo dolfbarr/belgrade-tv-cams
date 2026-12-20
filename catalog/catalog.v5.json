@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026122005,
-  "updated_at": "2026-12-20T05:03:14Z",
+  "revision": 2026122012,
+  "updated_at": "2026-12-20T12:19:39Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -427,18 +427,18 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam6/index.jpg",
-          "interval_ms": 3000,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam6/index.m3u8",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
           }
         },
         {
-          "type": "HLS",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam6/index.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam6/index.jpg",
+          "interval_ms": 3000,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
