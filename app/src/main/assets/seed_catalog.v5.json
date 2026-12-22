@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026122200,
-  "updated_at": "2026-12-22T00:38:19Z",
+  "revision": 2026122214,
+  "updated_at": "2026-12-22T14:03:29Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -273,21 +273,21 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_12.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
-          "headers": {
-            "Referer": "https://www.naxi.rs/kamere"
-          }
-        },
-        {
           "type": "HLS",
           "url": "https://srbija-nadlanu.ott.solutions/srbija-nadlanu/jur1-gargarina/playlist.m3u8",
           "headers": {
             "Referer": "https://kamere.24sedam.rs/",
             "Origin": "https://kamere.24sedam.rs",
             "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_12.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
+          "headers": {
+            "Referer": "https://www.naxi.rs/kamere"
           }
         }
       ]
@@ -387,21 +387,21 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://srbija-nadlanu.ott.solutions/srbija-nadlanu/zarkovo/playlist.m3u8",
-          "headers": {
-            "Referer": "https://kamere.24sedam.rs/",
-            "Origin": "https://kamere.24sedam.rs",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
-          }
-        },
-        {
           "type": "SNAPSHOT_POLL",
           "url": "https://stream.uzivobeograd.rs/live/cam_4.jpg",
           "interval_ms": 1500,
           "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
+          }
+        },
+        {
+          "type": "HLS",
+          "url": "https://srbija-nadlanu.ott.solutions/srbija-nadlanu/zarkovo/playlist.m3u8",
+          "headers": {
+            "Referer": "https://kamere.24sedam.rs/",
+            "Origin": "https://kamere.24sedam.rs",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
           }
         }
       ]
@@ -9892,11 +9892,11 @@
       "streams": [
         {
           "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/@kyotolivecamera/streams?match=%E6%B8%85%E6%B0%B4%E5%AF%BA%7CKiyomizu"
+          "url": "https://www.youtube.com/watch?v=-nSBtuB98FM"
         },
         {
           "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=-nSBtuB98FM"
+          "url": "https://www.youtube.com/@kyotolivecamera/streams?match=%E6%B8%85%E6%B0%B4%E5%AF%BA%7CKiyomizu"
         },
         {
           "type": "YOUTUBE_LIVE",
@@ -11447,7 +11447,7 @@
       "municipality": "Simpson Bay",
       "category": "BOULEVARDS",
       "direction": "East across Maho Beach and Beacon Hill Road into Runway 10 threshold",
-      "poster_url": "https://i.ytimg.com/vi/iSeH45R-8R0/hqdefault.jpg",
+      "poster_url": "https://i.ytimg.com/vi/EfR9f8oRs3A/hqdefault.jpg",
       "coordinates": {
         "lat": 18.0385,
         "lon": -63.1185
@@ -11455,7 +11455,7 @@
       "streams": [
         {
           "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=iSeH45R-8R0"
+          "url": "https://www.youtube.com/watch?v=EfR9f8oRs3A"
         },
         {
           "type": "YOUTUBE_LIVE",
