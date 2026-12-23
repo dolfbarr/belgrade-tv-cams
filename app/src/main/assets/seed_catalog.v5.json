@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026122313,
-  "updated_at": "2026-12-23T13:51:37Z",
+  "revision": 2026122322,
+  "updated_at": "2026-12-23T22:58:18Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -3449,15 +3449,15 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://imgproxy.windy.com/_/full/plain/current/1271712581/original.jpg",
-          "interval_ms": 60000,
-          "cache_buster_param": "v"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
           "url": "https://webcam.hopnakop.rs/webcam/feed3.jpg",
           "interval_ms": 8000,
           "cache_buster_param": "_"
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://imgproxy.windy.com/_/full/plain/current/1271712581/original.jpg",
+          "interval_ms": 60000,
+          "cache_buster_param": "v"
         }
       ]
     },
@@ -9244,14 +9244,14 @@
       },
       "streams": [
         {
+          "type": "YOUTUBE_LIVE",
+          "url": "https://www.youtube.com/watch?v=vk5BHoDxXf0"
+        },
+        {
           "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1689176350/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
-        },
-        {
-          "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=vk5BHoDxXf0"
         }
       ]
     },
@@ -9341,14 +9341,14 @@
       },
       "streams": [
         {
+          "type": "YOUTUBE_LIVE",
+          "url": "https://www.youtube.com/watch?v=5gVrWGRZo9s"
+        },
+        {
           "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1689176350/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
-        },
-        {
-          "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=5gVrWGRZo9s"
         }
       ]
     },
