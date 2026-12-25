@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026122422,
-  "updated_at": "2026-12-24T22:57:00Z",
+  "revision": 2026122506,
+  "updated_at": "2026-12-25T06:01:39Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -996,17 +996,17 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/pancevac.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_7.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_7.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/pancevac.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -1294,17 +1294,17 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/bogoslovija.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_5.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_5.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/bogoslovija.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -1378,17 +1378,17 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/vuk.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_6.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_6.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/vuk.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -1506,17 +1506,17 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/takovska.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_13.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_13.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/takovska.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -1548,17 +1548,17 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/despotastefana.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_17.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_17.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/despotastefana.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
