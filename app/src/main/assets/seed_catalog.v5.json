@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026122605,
-  "updated_at": "2026-12-26T05:55:38Z",
+  "revision": 2026122613,
+  "updated_at": "2026-12-26T13:06:06Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -387,21 +387,21 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://srbija-nadlanu.ott.solutions/srbija-nadlanu/zarkovo/playlist.m3u8",
-          "headers": {
-            "Referer": "https://kamere.24sedam.rs/",
-            "Origin": "https://kamere.24sedam.rs",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
-          }
-        },
-        {
           "type": "SNAPSHOT_POLL",
           "url": "https://stream.uzivobeograd.rs/live/cam_4.jpg",
           "interval_ms": 1500,
           "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
+          }
+        },
+        {
+          "type": "HLS",
+          "url": "https://srbija-nadlanu.ott.solutions/srbija-nadlanu/zarkovo/playlist.m3u8",
+          "headers": {
+            "Referer": "https://kamere.24sedam.rs/",
+            "Origin": "https://kamere.24sedam.rs",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
           }
         }
       ]
@@ -1209,17 +1209,17 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_20.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/trgnikole.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/trgnikole.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_20.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -5053,14 +5053,14 @@
       },
       "streams": [
         {
+          "type": "HLS",
+          "url": "https://live-msk2.camera.rt.ru/public/master.m3u8?sid=3374004d-7835-40d0-88c8-515ad29c4dcd"
+        },
+        {
           "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1622614150/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
-        },
-        {
-          "type": "HLS",
-          "url": "https://live-msk2.camera.rt.ru/public/master.m3u8?sid=3374004d-7835-40d0-88c8-515ad29c4dcd"
         }
       ]
     },
@@ -7280,14 +7280,14 @@
       },
       "streams": [
         {
+          "type": "YOUTUBE_LIVE",
+          "url": "https://www.youtube.com/watch?v=tw9PIVnDbbA"
+        },
+        {
           "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1360420099/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
-        },
-        {
-          "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=tw9PIVnDbbA"
         }
       ]
     },
