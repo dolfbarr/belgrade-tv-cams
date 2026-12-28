@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026122722,
-  "updated_at": "2026-12-27T22:41:14Z",
+  "revision": 2026122806,
+  "updated_at": "2026-12-28T06:37:36Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -3158,15 +3158,15 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://www.skijalistasrbije.rs/1kop.php?pic=SPBabinZubIzlaz",
-          "interval_ms": 15000,
-          "cache_buster_param": "t"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1390662340/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://www.skijalistasrbije.rs/1kop.php?pic=SPBabinZubIzlaz",
+          "interval_ms": 15000,
+          "cache_buster_param": "t"
         }
       ]
     },
@@ -3195,15 +3195,15 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://www.skijalistasrbije.rs/1kop.php?pic=SPGondolaIzlaz",
-          "interval_ms": 15000,
-          "cache_buster_param": "t"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1578590093/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://www.skijalistasrbije.rs/1kop.php?pic=SPGondolaIzlaz",
+          "interval_ms": 15000,
+          "cache_buster_param": "t"
         }
       ]
     },
@@ -3487,14 +3487,14 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://www.skijalistasrbije.rs/1kop.php?pic=Kopaonik",
-          "interval_ms": 15000,
+          "url": "https://cdn.skylinewebcams.com/live4631.jpg",
+          "interval_ms": 30000,
           "cache_buster_param": "t"
         },
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://cdn.skylinewebcams.com/live4631.jpg",
-          "interval_ms": 30000,
+          "url": "https://www.skijalistasrbije.rs/1kop.php?pic=Kopaonik",
+          "interval_ms": 15000,
           "cache_buster_param": "t"
         }
       ]
@@ -9732,18 +9732,18 @@
       },
       "streams": [
         {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://imgproxy.windy.com/_/full/plain/current/1586454316/original.jpg",
+          "interval_ms": 60000,
+          "cache_buster_param": "v"
+        },
+        {
           "type": "YOUTUBE_LIVE",
           "url": "https://www.youtube.com/watch?v=5B4LmH4JbnY"
         },
         {
           "type": "YOUTUBE_LIVE",
           "url": "https://www.youtube.com/watch?v=dfVK7ld38Ys"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://imgproxy.windy.com/_/full/plain/current/1586454316/original.jpg",
-          "interval_ms": 60000,
-          "cache_buster_param": "v"
         }
       ]
     },
