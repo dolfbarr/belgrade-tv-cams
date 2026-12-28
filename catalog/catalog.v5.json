@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026122806,
-  "updated_at": "2026-12-28T06:37:36Z",
+  "revision": 2026122822,
+  "updated_at": "2026-12-28T22:30:08Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -427,18 +427,18 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam6/index.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam6/index.jpg",
+          "interval_ms": 3000,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam6/index.jpg",
-          "interval_ms": 3000,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam6/index.m3u8",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
@@ -912,17 +912,17 @@
       },
       "streams": [
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/gazela.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_2.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_2.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/gazela.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -3158,15 +3158,15 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://imgproxy.windy.com/_/full/plain/current/1390662340/original.jpg",
-          "interval_ms": 60000,
-          "cache_buster_param": "v"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
           "url": "https://www.skijalistasrbije.rs/1kop.php?pic=SPBabinZubIzlaz",
           "interval_ms": 15000,
           "cache_buster_param": "t"
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://imgproxy.windy.com/_/full/plain/current/1390662340/original.jpg",
+          "interval_ms": 60000,
+          "cache_buster_param": "v"
         }
       ]
     },
@@ -3195,15 +3195,15 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://imgproxy.windy.com/_/full/plain/current/1578590093/original.jpg",
-          "interval_ms": 60000,
-          "cache_buster_param": "v"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
           "url": "https://www.skijalistasrbije.rs/1kop.php?pic=SPGondolaIzlaz",
           "interval_ms": 15000,
           "cache_buster_param": "t"
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://imgproxy.windy.com/_/full/plain/current/1578590093/original.jpg",
+          "interval_ms": 60000,
+          "cache_buster_param": "v"
         }
       ]
     },
@@ -3487,14 +3487,14 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://cdn.skylinewebcams.com/live4631.jpg",
-          "interval_ms": 30000,
+          "url": "https://www.skijalistasrbije.rs/1kop.php?pic=Kopaonik",
+          "interval_ms": 15000,
           "cache_buster_param": "t"
         },
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://www.skijalistasrbije.rs/1kop.php?pic=Kopaonik",
-          "interval_ms": 15000,
+          "url": "https://cdn.skylinewebcams.com/live4631.jpg",
+          "interval_ms": 30000,
           "cache_buster_param": "t"
         }
       ]
@@ -9829,14 +9829,14 @@
       },
       "streams": [
         {
+          "type": "YOUTUBE_LIVE",
+          "url": "https://www.youtube.com/watch?v=Pmdk2kHf-l8"
+        },
+        {
           "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1586457854/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
-        },
-        {
-          "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=Pmdk2kHf-l8"
         }
       ]
     },
