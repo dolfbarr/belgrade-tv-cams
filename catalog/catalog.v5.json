@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026122919,
-  "updated_at": "2026-12-29T19:59:35Z",
+  "revision": 2026123006,
+  "updated_at": "2026-12-30T06:31:07Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -4747,14 +4747,14 @@
       },
       "streams": [
         {
+          "type": "HLS",
+          "url": "https://cdn08.vtomske.ru/hls/stream6.m3u8"
+        },
+        {
           "type": "SNAPSHOT_POLL",
           "url": "https://cdn08.vtomske.ru/stream/21.jpg",
           "interval_ms": 8000,
           "cache_buster_param": "_"
-        },
-        {
-          "type": "HLS",
-          "url": "https://cdn08.vtomske.ru/hls/stream6.m3u8"
         }
       ]
     },
@@ -4781,15 +4781,15 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://cdn08.vtomske.ru/stream/admcam1.jpg",
-          "interval_ms": 10000,
-          "cache_buster_param": "_"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1623915502/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://cdn08.vtomske.ru/stream/admcam1.jpg",
+          "interval_ms": 10000,
+          "cache_buster_param": "_"
         }
       ]
     },
@@ -4816,15 +4816,15 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://cdn08.vtomske.ru/stream/23.jpg",
-          "interval_ms": 10000,
-          "cache_buster_param": "_"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1618476507/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://cdn08.vtomske.ru/stream/23.jpg",
+          "interval_ms": 10000,
+          "cache_buster_param": "_"
         }
       ]
     },
