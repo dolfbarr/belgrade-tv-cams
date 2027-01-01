@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2027010106,
-  "updated_at": "2027-01-01T06:57:20Z",
+  "revision": 2027010119,
+  "updated_at": "2027-01-01T19:54:08Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -9244,14 +9244,14 @@
       },
       "streams": [
         {
+          "type": "YOUTUBE_LIVE",
+          "url": "https://www.youtube.com/watch?v=vk5BHoDxXf0"
+        },
+        {
           "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1689176350/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
-        },
-        {
-          "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=vk5BHoDxXf0"
         }
       ]
     },
@@ -9341,14 +9341,14 @@
       },
       "streams": [
         {
+          "type": "YOUTUBE_LIVE",
+          "url": "https://www.youtube.com/watch?v=5gVrWGRZo9s"
+        },
+        {
           "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1689176350/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
-        },
-        {
-          "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=5gVrWGRZo9s"
         }
       ]
     },
@@ -10933,11 +10933,11 @@
       "streams": [
         {
           "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/@VaticanNews/streams?match=Vatican%20Media%20Live%7CSan%20Pietro"
+          "url": "https://www.youtube.com/watch?v=03pYP2Nmreo"
         },
         {
           "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=03pYP2Nmreo"
+          "url": "https://www.youtube.com/@VaticanNews/streams?match=Vatican%20Media%20Live%7CSan%20Pietro"
         }
       ]
     },
