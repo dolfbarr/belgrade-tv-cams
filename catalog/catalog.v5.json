@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "revision": 2026123119,
-  "updated_at": "2026-12-31T19:53:00Z",
+  "revision": 2027010106,
+  "updated_at": "2027-01-01T06:57:20Z",
   "cameras": [
     {
       "id": "bg-most-na-adi-topcider",
@@ -471,18 +471,18 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam5/index.jpg",
-          "interval_ms": 3000,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam5/index.m3u8",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
           }
         },
         {
-          "type": "HLS",
-          "url": "https://cam.bitinfo.co.rs/front_pan_cam5/index.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://cam.bitinfo.co.rs/front_pan_cam5/index.jpg",
+          "interval_ms": 3000,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://kamere.toll4all.com/",
             "Origin": "https://kamere.toll4all.com"
@@ -912,17 +912,17 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_2.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/gazela.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/gazela.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_2.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -1082,17 +1082,17 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_8.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/slavija.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/slavija.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_8.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -1124,17 +1124,17 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_3.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/autokomanda.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/autokomanda.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_3.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -1209,17 +1209,17 @@
       },
       "streams": [
         {
-          "type": "SNAPSHOT_POLL",
-          "url": "https://stream.uzivobeograd.rs/live/cam_20.jpg",
-          "interval_ms": 1500,
-          "cache_buster_param": "_",
+          "type": "HLS",
+          "url": "https://streamer.devnet.rs/hls/trgnikole.m3u8",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
         },
         {
-          "type": "HLS",
-          "url": "https://streamer.devnet.rs/hls/trgnikole.m3u8",
+          "type": "SNAPSHOT_POLL",
+          "url": "https://stream.uzivobeograd.rs/live/cam_20.jpg",
+          "interval_ms": 1500,
+          "cache_buster_param": "_",
           "headers": {
             "Referer": "https://www.naxi.rs/kamere"
           }
@@ -7374,15 +7374,15 @@
       "streams": [
         {
           "type": "SNAPSHOT_POLL",
-          "url": "https://wtvpict.feratel.com/picture/37/3385.jpeg",
-          "interval_ms": 60000,
-          "cache_buster_param": "t"
-        },
-        {
-          "type": "SNAPSHOT_POLL",
           "url": "https://imgproxy.windy.com/_/full/plain/current/1666966383/original.jpg",
           "interval_ms": 60000,
           "cache_buster_param": "v"
+        },
+        {
+          "type": "SNAPSHOT_POLL",
+          "url": "https://wtvpict.feratel.com/picture/37/3385.jpeg",
+          "interval_ms": 60000,
+          "cache_buster_param": "t"
         }
       ]
     },
@@ -10933,11 +10933,11 @@
       "streams": [
         {
           "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/watch?v=03pYP2Nmreo"
+          "url": "https://www.youtube.com/@VaticanNews/streams?match=Vatican%20Media%20Live%7CSan%20Pietro"
         },
         {
           "type": "YOUTUBE_LIVE",
-          "url": "https://www.youtube.com/@VaticanNews/streams?match=Vatican%20Media%20Live%7CSan%20Pietro"
+          "url": "https://www.youtube.com/watch?v=03pYP2Nmreo"
         }
       ]
     },
